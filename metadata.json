@@ -1,0 +1,6 @@
+{
+  "name": "Club Studio 2026 — Official Jersey Blueprint",
+  "description": "Interactive 2026 club merchandise sizing and customization blueprint studio with 3D garment stage, live kinetic jersey typography, and real-time flat garment measurements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
